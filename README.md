@@ -5,9 +5,7 @@ I'm **Cooper Sizemore**, a motivated **computer science** student graduating fro
 
 Here's one of my favorite songs as of late: [Distant Lover](https://youtu.be/XieemfCOWlo?si=8r4YInJ663aurUi3)
 
-## Projects! 👨‍💻
-
-Right now, I'm building [WolfHacks](https://wolfhacks.org), a brand new 24-hr hackathon by ACM at NC State,  as a lead organizer. Many exciting things underway with this! 
+## Projects! 👨‍💻 
 
 Check out [Interview Arcade](https://github.com/coopersizemore/InterviewArcade), my HackNC 2025 **1st Place winning** Hackathon Project where my team and I built a mock technical interview tool powered by AI in 24 hours!
 
